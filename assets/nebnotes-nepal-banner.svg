@@ -1,178 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="650" viewBox="0 0 1400 650" role="img" aria-labelledby="title desc">
-  <title id="title">NEB Notes Nepal — Learn Clearly. Practice Smartly. Achieve More.</title>
-  <desc id="desc">An animated Nepal-inspired learning scene with Himalayan mountains, traditional pagoda architecture, an illuminated open book, and floating education symbols. No flags.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-labelledby="title desc">
+  <title id="title">NEB Notes Nepal</title>
+  <desc id="desc">A dimensional Himalayan learning landscape with a traditional pagoda temple, an illuminated open book, floating academic symbols, drifting clouds and gentle animated snowfall.</desc>
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0.95" y2="1">
-      <stop offset="0" stop-color="#071B3C"/>
-      <stop offset=".48" stop-color="#0B5790"/>
-      <stop offset="1" stop-color="#10A7A0"/>
-    </linearGradient>
-    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F8D78A" stop-opacity=".75"/>
-      <stop offset=".55" stop-color="#F8D78A" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#F8D78A" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#B9D9F2"/>
-    </linearGradient>
-    <linearGradient id="book" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFFDF4"/>
-      <stop offset="1" stop-color="#E8F4FF"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#FFF3B0"/>
-      <stop offset=".52" stop-color="#F8C65C"/>
-      <stop offset="1" stop-color="#E99A36"/>
-    </linearGradient>
-    <linearGradient id="temple" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F36A45"/>
-      <stop offset="1" stop-color="#9E263C"/>
-    </linearGradient>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="22"/>
-    </filter>
-    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="8"/>
-    </filter>
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#03152D" flood-opacity=".42"/>
-    </filter>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071A3A"/><stop offset=".52" stop-color="#075B8E"/><stop offset="1" stop-color="#0B918C"/></linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8D58A" stop-opacity=".72"/><stop offset="1" stop-color="#F8D58A" stop-opacity="0"/></linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#B9DDF1"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF5C5"/><stop offset=".5" stop-color="#F8C75F"/><stop offset="1" stop-color="#E49A38"/></linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D9ECF8"/></linearGradient>
+    <linearGradient id="temple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E87952"/><stop offset="1" stop-color="#7E2C47"/></linearGradient>
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#03152D" flood-opacity=".48"/></filter>
   </defs>
 
-  <rect width="1400" height="650" rx="30" fill="url(#sky)"/>
-  <circle cx="690" cy="255" r="230" fill="#F8C65C" opacity=".12" filter="url(#glow)">
-    <animate attributeName="opacity" values=".08;.2;.08" dur="8s" repeatCount="indefinite"/>
-  </circle>
-  <ellipse cx="690" cy="420" rx="560" ry="190" fill="url(#horizon)"/>
+  <rect width="1400" height="620" rx="30" fill="url(#sky)"/>
+  <circle cx="690" cy="300" r="220" fill="#F8C65C" opacity=".16" filter="url(#glow)"><animate attributeName="opacity" values=".08;.22;.08" dur="7s" repeatCount="indefinite"/></circle>
+  <ellipse cx="690" cy="420" rx="650" ry="210" fill="url(#horizon)"/>
 
-  <!-- Slow-moving clouds -->
-  <g fill="#EAF7FF" opacity=".28">
-    <g>
-      <ellipse cx="170" cy="115" rx="82" ry="20"/>
-      <ellipse cx="205" cy="105" rx="54" ry="26"/>
-      <animateTransform attributeName="transform" type="translate" values="-25 0;25 0;-25 0" dur="34s" repeatCount="indefinite"/>
-    </g>
-    <g>
-      <ellipse cx="1010" cy="88" rx="72" ry="18"/>
-      <ellipse cx="1045" cy="80" rx="42" ry="23"/>
-      <animateTransform attributeName="transform" type="translate" values="20 0;-24 0;20 0" dur="39s" repeatCount="indefinite"/>
-    </g>
+  <!-- Layered Himalayan peaks -->
+  <path d="M0 390 L115 235 L196 318 L332 118 L462 315 L562 215 L700 365 L840 215 L975 354 L1110 152 L1248 335 L1342 244 L1400 300 V620 H0Z" fill="#173F70"/>
+  <path d="M0 390 L115 235 L196 318 L332 118 L462 315 L562 215 L700 365 L840 215 L975 354 L1110 152 L1248 335 L1342 244 L1400 300" fill="none" stroke="#86C8E4" stroke-width="3" opacity=".48"/>
+  <path d="M68 299 L115 235 L154 279 L119 260 L108 282 L94 265Z" fill="url(#snow)"/>
+  <path d="M258 212 L332 118 L401 239 L354 195 L332 210 L306 165 L283 204Z" fill="url(#snow)"/>
+  <path d="M495 278 L562 215 L631 297 L585 265 L562 278 L545 250Z" fill="url(#snow)"/>
+  <path d="M1034 220 L1110 152 L1180 253 L1134 213 L1110 225 L1088 188 L1064 223Z" fill="url(#snow)"/>
+  <path d="M1270 288 L1342 244 L1392 306 L1355 284 L1342 293 L1324 269Z" fill="url(#snow)"/>
+
+  <!-- Foreground foothills -->
+  <path d="M0 432 Q170 360 340 420 T690 415 T1035 421 T1400 390 V620 H0Z" fill="#123D59"/>
+  <path d="M0 488 Q210 410 390 460 T755 460 T1110 448 T1400 452 V620 H0Z" fill="#0B6954"/>
+  <path d="M0 535 Q220 475 430 520 T820 515 T1175 494 T1400 510 V620 H0Z" fill="#087A70" opacity=".8"/>
+
+  <!-- Distant pine silhouettes -->
+  <g fill="#073F45" opacity=".9">
+    <path d="M62 478 L86 402 L110 478Z M68 503 L86 431 L104 503Z"/>
+    <path d="M130 487 L155 410 L180 487Z M137 512 L155 440 L173 512Z"/>
+    <path d="M1170 476 L1194 405 L1218 476Z M1178 503 L1194 433 L1210 503Z"/>
+    <path d="M1250 478 L1275 398 L1300 478Z M1258 505 L1275 430 L1292 505Z"/>
   </g>
 
-  <!-- Distant Himalayan range -->
-  <path d="M0 390 L108 252 L183 327 L315 150 L442 330 L543 224 L685 375 L816 228 L948 360 L1092 184 L1226 346 L1328 260 L1400 335 V650 H0Z" fill="#183F70"/>
-  <path d="M0 401 L108 252 L183 327 L315 150 L442 330 L543 224 L685 375 L816 228 L948 360 L1092 184 L1226 346 L1328 260 L1400 335" fill="none" stroke="#74B4D7" stroke-width="3" opacity=".55"/>
-  <path d="M64 312 L108 252 L143 295 L112 281 L101 302 L88 284Z" fill="url(#snow)"/>
-  <path d="M244 230 L315 150 L382 259 L338 222 L315 235 L289 195 L271 229Z" fill="url(#snow)"/>
-  <path d="M478 281 L543 224 L612 305 L565 275 L543 288 L526 260Z" fill="url(#snow)"/>
-  <path d="M1017 248 L1092 184 L1161 276 L1116 245 L1092 255 L1070 222 L1048 252Z" fill="url(#snow)"/>
-  <path d="M1260 310 L1328 260 L1382 328 L1344 305 L1328 313 L1311 290Z" fill="url(#snow)"/>
-
-  <!-- Foothills -->
-  <path d="M0 420 Q170 350 330 410 T670 404 T1010 410 T1400 385 V650 H0Z" fill="#123B55"/>
-  <path d="M0 470 Q190 405 355 456 T690 455 T1030 448 T1400 430 V650 H0Z" fill="#0C654F"/>
-  <path d="M0 520 Q210 470 410 510 T790 505 T1160 480 T1400 500 V650 H0Z" fill="#08796B" opacity=".72"/>
-
-  <!-- Distant trees -->
-  <g fill="#073E43" opacity=".9">
-    <path d="M75 478 L98 410 L121 478Z M82 500 L98 438 L114 500Z"/>
-    <path d="M135 480 L159 405 L183 480Z M143 505 L159 438 L175 505Z"/>
-    <path d="M1170 475 L1193 402 L1216 475Z M1178 500 L1193 432 L1208 500Z"/>
-    <path d="M1245 478 L1268 399 L1291 478Z M1253 505 L1268 431 L1283 505Z"/>
-    <path d="M1320 480 L1343 412 L1366 480Z"/>
+  <!-- Nepal-inspired pagoda architecture -->
+  <g transform="translate(1115 236)" filter="url(#shadow)">
+    <path d="M65 0 L78 28 L52 28Z" fill="url(#gold)"/>
+    <path d="M43 30 Q78 8 113 30 L123 43 H33Z" fill="url(#temple)" stroke="#F2C875" stroke-width="3"/>
+    <path d="M28 45 Q78 20 128 45 L143 60 H13Z" fill="#A33B49" stroke="#F2C875" stroke-width="3"/>
+    <rect x="31" y="60" width="94" height="17" fill="#E6B75C"/>
+    <path d="M22 80 Q78 54 134 80 L148 97 H8Z" fill="url(#temple)" stroke="#F2C875" stroke-width="3"/>
+    <path d="M2 99 Q78 67 154 99 L166 117 H-10Z" fill="#8E3045" stroke="#F2C875" stroke-width="3"/>
+    <rect x="13" y="117" width="130" height="21" fill="#E6B75C"/>
+    <path d="M18 141 H138 V196 H18Z" fill="#6F344A"/>
+    <path d="M46 151 H66 V196 H46Z M91 151 H111 V196 H91Z" fill="#F5D9A5"/>
+    <path d="M0 199 H156" stroke="#F3C66F" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-8 210 H164" stroke="#542B4A" stroke-width="5" stroke-linecap="round"/>
   </g>
 
-  <!-- Pagoda temple, right side -->
-  <g transform="translate(1115 245)" filter="url(#shadow)">
-    <path d="M65 0 L78 29 L52 29Z" fill="url(#gold)"/>
-    <path d="M44 31 Q78 8 112 31 L121 43 H35Z" fill="url(#temple)" stroke="#F4C46A" stroke-width="3"/>
-    <path d="M31 45 Q78 20 125 45 L140 60 H16Z" fill="#A62C3E" stroke="#F2BC59" stroke-width="3"/>
-    <rect x="34" y="60" width="88" height="18" fill="#F2BC59"/>
-    <path d="M26 80 Q78 53 130 80 L144 95 H12Z" fill="url(#temple)" stroke="#F4C46A" stroke-width="3"/>
-    <path d="M7 98 Q78 66 149 98 L161 116 H-5Z" fill="#9F273A" stroke="#F2BC59" stroke-width="3"/>
-    <rect x="16" y="116" width="124" height="22" fill="#E7A94B"/>
-    <path d="M22 140 H134 V195 H22Z" fill="#7A3141"/>
-    <path d="M12 137 Q78 120 144 137 V147 H12Z" fill="#D54B42"/>
-    <rect x="47" y="151" width="18" height="44" rx="8" fill="#F5D79C"/>
-    <rect x="91" y="151" width="18" height="44" rx="8" fill="#F5D79C"/>
-    <path d="M0 198 H156" stroke="#F4C46A" stroke-width="8" stroke-linecap="round"/>
-    <path d="M-9 208 H165" stroke="#6D263C" stroke-width="5" stroke-linecap="round"/>
-  </g>
-
-  <!-- Floating learning symbols -->
+  <!-- Floating academic symbols -->
   <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">
-    <g transform="translate(205 205)" fill="#FFE7A0">
-      <circle r="37" fill="#FFFFFF" opacity=".08" stroke="#F8D77A" stroke-opacity=".55"/>
-      <text y="12" font-size="43">∑</text>
-      <animateTransform attributeName="transform" type="translate" values="205 205;205 194;205 205" dur="5s" repeatCount="indefinite"/>
-    </g>
-    <g transform="translate(475 145)" fill="#D8F5FF">
-      <circle r="33" fill="#FFFFFF" opacity=".08" stroke="#9BE5F0" stroke-opacity=".65"/>
-      <text y="12" font-size="33">&lt;/&gt;</text>
-      <animateTransform attributeName="transform" type="translate" values="475 145;475 134;475 145" dur="6s" repeatCount="indefinite"/>
-    </g>
-    <g transform="translate(855 158)" fill="#FFE7A0">
-      <circle r="36" fill="#FFFFFF" opacity=".08" stroke="#F8D77A" stroke-opacity=".65"/>
-      <text y="13" font-size="43">π</text>
-      <animateTransform attributeName="transform" type="translate" values="855 158;855 170;855 158" dur="5.5s" repeatCount="indefinite"/>
-    </g>
-    <g transform="translate(1015 270)" fill="#D8F5FF">
-      <circle r="31" fill="#FFFFFF" opacity=".08" stroke="#9BE5F0" stroke-opacity=".65"/>
-      <text y="12" font-size="30">⚛</text>
-      <animateTransform attributeName="transform" type="translate" values="1015 270;1015 258;1015 270" dur="6.5s" repeatCount="indefinite"/>
-    </g>
+    <g fill="#FFE9A5"><circle cx="202" cy="207" r="37" fill="#FFFFFF" opacity=".08" stroke="#F8D77A" stroke-opacity=".7"/><text x="202" y="220" font-size="43">∑</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/></g>
+    <g fill="#DDF7FF"><circle cx="470" cy="154" r="32" fill="#FFFFFF" opacity=".08" stroke="#A9E8F4" stroke-opacity=".7"/><text x="470" y="165" font-size="31">&lt;/&gt;</text><animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="6s" repeatCount="indefinite"/></g>
+    <g fill="#FFE9A5"><circle cx="850" cy="164" r="34" fill="#FFFFFF" opacity=".08" stroke="#F8D77A" stroke-opacity=".7"/><text x="850" y="179" font-size="43">π</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5.5s" repeatCount="indefinite"/></g>
+    <g fill="#DDF7FF"><circle cx="1015" cy="272" r="30" fill="#FFFFFF" opacity=".08" stroke="#A9E8F4" stroke-opacity=".7"/><text x="1015" y="283" font-size="30">⚛</text><animateTransform attributeName="transform" type="translate" values="0 0;0 9;0 0" dur="6.5s" repeatCount="indefinite"/></g>
   </g>
 
-  <!-- Tiny twinkling particles -->
-  <g fill="#FFF2BD">
-    <circle cx="275" cy="95" r="3"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="390" cy="260" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="740" cy="100" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="930" cy="225" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
-    <circle cx="1060" cy="125" r="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+  <!-- Open book with dimensional pages -->
+  <ellipse cx="690" cy="505" rx="245" ry="75" fill="#F7C75D" opacity=".28" filter="url(#glow)"><animate attributeName="opacity" values=".16;.35;.16" dur="5s" repeatCount="indefinite"/></ellipse>
+  <g transform="translate(480 350)" filter="url(#shadow)">
+    <path d="M0 64 Q105 18 210 72 Q315 18 420 64 L410 176 Q312 134 210 190 Q108 134 10 176Z" fill="#092A4D" opacity=".75" transform="translate(0 9)"/>
+    <path d="M10 52 Q110 6 210 64 V174 Q110 121 10 153Z" fill="url(#book)" stroke="#B9D8E9" stroke-width="3"/>
+    <path d="M210 64 Q310 6 410 52 V153 Q310 121 210 174Z" fill="url(#book)" stroke="#B9D8E9" stroke-width="3"/>
+    <path d="M210 64 V174" stroke="#D6A84D" stroke-width="4"/>
+    <g stroke="#87A9C4" stroke-width="3" stroke-linecap="round" opacity=".82">
+      <path d="M45 77 Q108 58 171 85 M45 100 Q108 81 171 108 M45 123 Q108 104 171 131"/>
+      <path d="M249 85 Q312 58 375 77 M249 108 Q312 81 375 100 M249 131 Q312 104 375 123"/>
+    </g>
+    <path d="M210 64 Q210 36 210 25 M210 25 Q196 10 182 20 M210 25 Q224 10 238 20" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
   </g>
 
-  <!-- Main title -->
+  <!-- Title and tagline -->
   <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-    <text x="640" y="82" fill="#D6F5F2" font-size="20" font-weight="700" letter-spacing="5">A DIGITAL LEARNING SPACE FOR NEPAL</text>
-    <text x="640" y="143" fill="#FFFFFF" font-size="58" font-weight="800" letter-spacing="-1.5">NEB NOTES NEPAL</text>
-    <text x="640" y="184" fill="#FFE69C" font-size="26" font-weight="700">Learn Clearly. Practice Smartly. Achieve More.</text>
+    <text x="650" y="70" fill="#C9F5F0" font-size="19" font-weight="700" letter-spacing="5">A DIGITAL LEARNING SPACE</text>
+    <text x="650" y="126" fill="#FFFFFF" font-size="57" font-weight="800" letter-spacing="-1.5">NEB NOTES NEPAL</text>
+    <text x="650" y="169" fill="#FFE69C" font-size="25" font-weight="700">Learn Clearly. Practice Smartly. Achieve More.</text>
   </g>
 
-  <!-- Soft book illumination -->
-  <ellipse cx="650" cy="515" rx="250" ry="74" fill="#FFDA75" opacity=".34" filter="url(#glow)">
-    <animate attributeName="opacity" values=".22;.4;.22" dur="5s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <!-- Open book -->
-  <g transform="translate(420 365)" filter="url(#shadow)">
-    <path d="M0 54 Q104 10 210 64 Q315 10 420 54 L410 168 Q312 128 210 183 Q108 128 10 168Z" fill="#092D51" opacity=".8" transform="translate(0 10)"/>
-    <path d="M10 42 Q110 0 210 55 V166 Q110 115 10 145Z" fill="url(#book)" stroke="#B9D6E7" stroke-width="3"/>
-    <path d="M210 55 Q310 0 410 42 V145 Q310 115 210 166Z" fill="url(#book)" stroke="#B9D6E7" stroke-width="3"/>
-    <path d="M210 55 V166" stroke="#D6A94E" stroke-width="4"/>
-    <g stroke="#86A9C2" stroke-width="3" stroke-linecap="round" opacity=".8">
-      <path d="M45 66 Q108 49 170 75 M45 88 Q110 73 170 96 M45 110 Q110 96 170 117"/>
-      <path d="M250 75 Q312 49 375 66 M250 96 Q312 73 375 88 M250 117 Q312 96 375 110"/>
-    </g>
-    <path d="M210 55 Q210 29 210 17" stroke="#F7C85D" stroke-width="4" stroke-linecap="round"/>
-    <path d="M210 17 Q196 2 183 12" stroke="#F7C85D" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <path d="M210 17 Q224 2 237 12" stroke="#F7C85D" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Curriculum labels -->
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-weight="700">
+    <rect x="180" y="566" width="290" height="39" rx="19" fill="#FFFFFF" fill-opacity=".13" stroke="#D8F3FF" stroke-opacity=".6"/>
+    <text x="325" y="591" fill="#FFFFFF" font-size="17">GRADES 6–12</text>
+    <rect x="555" y="566" width="290" height="39" rx="19" fill="#FFFFFF" fill-opacity=".13" stroke="#D8F3FF" stroke-opacity=".6"/>
+    <text x="700" y="591" fill="#FFFFFF" font-size="17">TU B.Sc. CSIT</text>
+    <rect x="930" y="566" width="290" height="39" rx="19" fill="#FFFFFF" fill-opacity=".13" stroke="#D8F3FF" stroke-opacity=".6"/>
+    <text x="1075" y="591" fill="#FFFFFF" font-size="17">NOTES • PRACTICE • REVISION</text>
   </g>
 
-  <!-- Glass-style learning labels -->
-  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-    <g>
-      <rect x="175" y="585" width="300" height="43" rx="21" fill="#FFFFFF" fill-opacity=".13" stroke="#D8F3FF" stroke-opacity=".55"/>
-      <text x="325" y="613" fill="#FFFFFF" font-size="18" font-weight="700">GRADES 6–12</text>
-    </g>
-    <g>
-      <rect x="550" y="585" width="300" height="43" rx="21" fill="#FFFFFF" fill-opacity=".13" stroke="#D8F3FF" stroke-opacity=".55"/>
-      <text x="700" y="613" fill="#FFFFFF" font-size="18" font-weight="700">TU B.Sc. CSIT</text>
-    </g>
-    <g>
-      <rect x="925" y="585" width="300" height="43" rx="21" fill="#FFFFFF" fill-opacity=".13" stroke="#D8F3FF" stroke-opacity=".55"/>
-      <text x="1075" y="613" fill="#FFFFFF" font-size="18" font-weight="700">NOTES • PRACTICE • REVISION</text>
-    </g>
+  <!-- Gentle animated snowfall -->
+  <g fill="#FFFFFF" opacity=".82">
+    <circle cx="55" cy="-25" r="2.2"><animate attributeName="cy" values="-25;650" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="150" cy="-80" r="1.5"><animate attributeName="cy" values="-80;650" dur="13s" repeatCount="indefinite"/><animate attributeName="cx" values="150;175;150" dur="13s" repeatCount="indefinite"/></circle>
+    <circle cx="245" cy="-40" r="2"><animate attributeName="cy" values="-40;650" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="355" cy="-110" r="1.6"><animate attributeName="cy" values="-110;650" dur="14s" repeatCount="indefinite"/><animate attributeName="cx" values="355;330;355" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="455" cy="-55" r="2.1"><animate attributeName="cy" values="-55;650" dur="12s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="-95" r="1.4"><animate attributeName="cy" values="-95;650" dur="15s" repeatCount="indefinite"/></circle>
+    <circle cx="665" cy="-35" r="2"><animate attributeName="cy" values="-35;650" dur="11.5s" repeatCount="indefinite"/><animate attributeName="cx" values="665;690;665" dur="11.5s" repeatCount="indefinite"/></circle>
+    <circle cx="775" cy="-100" r="1.5"><animate attributeName="cy" values="-100;650" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="875" cy="-25" r="2.2"><animate attributeName="cy" values="-25;650" dur="10.5s" repeatCount="indefinite"/></circle>
+    <circle cx="980" cy="-75" r="1.5"><animate attributeName="cy" values="-75;650" dur="13.5s" repeatCount="indefinite"/><animate attributeName="cx" values="980;1000;980" dur="13.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1085" cy="-45" r="2"><animate attributeName="cy" values="-45;650" dur="11.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1180" cy="-105" r="1.5"><animate attributeName="cy" values="-105;650" dur="14.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1280" cy="-30" r="2.2"><animate attributeName="cy" values="-30;650" dur="10.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1360" cy="-90" r="1.4"><animate attributeName="cy" values="-90;650" dur="15s" repeatCount="indefinite"/></circle>
+    <circle cx="90" cy="130" r="1.3"><animate attributeName="cy" values="130;650" dur="12s" repeatCount="indefinite"/></circle>
+    <circle cx="290" cy="90" r="1.3"><animate attributeName="cy" values="90;650" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="510" cy="200" r="1.4"><animate attributeName="cy" values="200;650" dur="13s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="95" r="1.5"><animate attributeName="cy" values="95;650" dur="12.5s" repeatCount="indefinite"/></circle>
+    <circle cx="920" cy="175" r="1.2"><animate attributeName="cy" values="175;650" dur="13.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1130" cy="135" r="1.6"><animate attributeName="cy" values="135;650" dur="12.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1310" cy="185" r="1.3"><animate attributeName="cy" values="185;650" dur="14.2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- Fine sparkle particles -->
+  <g fill="#FFF0B6">
+    <circle cx="278" cy="95" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="385" cy="255" r="1.8"><animate attributeName="opacity" values="1;.18;1" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="92" r="2.1"><animate attributeName="opacity" values=".15;1;.15" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="950" cy="230" r="1.7"><animate attributeName="opacity" values="1;.18;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="118" r="1.8"><animate attributeName="opacity" values=".15;1;.15" dur="2.9s" repeatCount="indefinite"/></circle>
   </g>
 </svg>
