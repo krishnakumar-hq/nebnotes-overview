@@ -255,6 +255,15 @@ The following organisations are important references for maintaining curriculum 
 
 Official curricula, examination frameworks and schedules can be revised. The applicable edition and publication date should be checked before using a reference to prepare or update learning material.
 
+## Python Content Studio Documentation
+
+The project also uses a maintainer-facing desktop authoring workspace to prepare structured school and TU B.Sc. CSIT learning resources. The Studio is separate from the student-facing website. This public overview repository provides documentation only; it does not distribute the application source, executable, private configuration or credentials.
+
+- [Python Content Studio Overview](PYTHON_STUDIO_OVERVIEW.md) — what the tool is for, its authoring areas, save/publish actions and current MCQ publishing limitation.
+- [Python Content Studio Authoring Guide](PYTHON_STUDIO_AUTHORING_GUIDE.md) — how to select a lesson, write Markdown and LaTeX, use ordered blocks and templates, manage MCQs, and understand publishing actions.
+
+**MCQ publication status:** newly authored MCQs in the current Studio workflow are saved as private drafts. Their public-publishing control is disabled until answer checking can be handled safely on the server. Saving or previewing an MCQ does not publish it to students.
+
 ## Technology Overview
 
 NEB Notes Nepal uses a web application, shared educational data and a companion mobile application that is being developed.
